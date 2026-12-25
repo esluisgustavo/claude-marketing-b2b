@@ -1,0 +1,6 @@
+.env
+*.env
+.DS_Store
+resultados/
+*.csv
+dashboard-*.html

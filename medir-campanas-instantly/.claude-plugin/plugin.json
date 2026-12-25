@@ -1,0 +1,10 @@
+{
+  "name": "medir-campanas-instantly",
+  "version": "1.0.0",
+  "description": "Extrae, analiza y visualiza las respuestas de tus campañas de Instantly.",
+  "author": {
+    "name": "Luis Gustavo",
+    "url": "https://github.com/esluisgustavo"
+  },
+  "license": "MIT"
+}

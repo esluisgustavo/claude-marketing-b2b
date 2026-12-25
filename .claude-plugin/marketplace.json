@@ -1,0 +1,22 @@
+{
+  "name": "claude-marketing-b2b",
+  "owner": {
+    "name": "Luis Gustavo",
+    "url": "https://github.com/esluisgustavo"
+  },
+  "metadata": {
+    "description": "Skills de Claude para marketing y ventas B2B."
+  },
+  "plugins": [
+    {
+      "name": "cualificar-empresas",
+      "source": "./cualificar-empresas",
+      "description": "Cualifica empresas leyendo su web, con Apollo, Firecrawl y Airtable."
+    },
+    {
+      "name": "medir-campanas-instantly",
+      "source": "./medir-campanas-instantly",
+      "description": "Extrae, analiza y visualiza las respuestas de tus campañas de Instantly."
+    }
+  ]
+}

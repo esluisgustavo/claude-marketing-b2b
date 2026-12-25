@@ -1,0 +1,10 @@
+{
+  "name": "cualificar-empresas",
+  "version": "1.0.0",
+  "description": "Cualifica empresas leyendo su web, con Apollo, Firecrawl y Airtable.",
+  "author": {
+    "name": "Luis Gustavo",
+    "url": "https://github.com/esluisgustavo"
+  },
+  "license": "MIT"
+}

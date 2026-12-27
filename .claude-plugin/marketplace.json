@@ -17,6 +17,11 @@
       "name": "medir-campanas-instantly",
       "source": "./medir-campanas-instantly",
       "description": "Extrae, analiza y visualiza las respuestas de tus campañas de Instantly."
+    },
+    {
+      "name": "crear-skills",
+      "source": "./crear-skills",
+      "description": "Crea, mejora y revisa skills de Claude Code en español."
     }
   ]
 }

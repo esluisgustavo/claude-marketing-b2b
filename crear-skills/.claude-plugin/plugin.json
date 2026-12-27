@@ -1,0 +1,10 @@
+{
+  "name": "crear-skills",
+  "version": "1.0.0",
+  "description": "Crea, mejora y revisa skills de Claude Code en español.",
+  "author": {
+    "name": "Luis Gustavo",
+    "url": "https://github.com/esluisgustavo"
+  },
+  "license": "MIT"
+}

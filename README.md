@@ -7,6 +7,7 @@ Las skills y los procesos que enseño en [mi canal de YouTube](https://www.youtu
 | [cualificar-empresas](cualificar-empresas) | Cualificar empresas leyendo su web | [Cómo Usar Apollo con Claude](https://www.youtube.com/watch?v=4pue2c9hk9I) |
 | [medir-campanas-instantly](medir-campanas-instantly) | Sacar y analizar las respuestas de tus campañas | [Cómo Medir tus Campañas en Instantly](https://www.youtube.com/watch?v=tccGnMrD2Hw) |
 | [agentes-para-prospectar](agentes-para-prospectar) | Pasar de una señal de mercado a un correo por persona | [Copia mis #3 Agentes de Claude Code](https://www.youtube.com/watch?v=fbZyG30Za_M) |
+| [crear-skills](crear-skills) | Convertir un proceso tuyo en una skill, o arreglar una que no se activa | [Copia mis #3 Agentes de Claude Code](https://www.youtube.com/watch?v=fbZyG30Za_M) |
 
 ## Instalar una skill
 
